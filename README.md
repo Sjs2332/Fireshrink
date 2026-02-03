@@ -21,7 +21,7 @@ Cloud storage bills scale silently. I built FireShrink to solve the "upload firs
 ### 1. Installation
 
 ```bash
-git clone https://github.com/yourusername/fireshrink.git
+git clone https://github.com/Sjs2332/Fireshrink.git
 cd fireshrink
 npm install
 npm link # Optional: makes 'fireshrink' available globally
